@@ -20,7 +20,7 @@ permissions:
 jobs:
   lemmascript:
     name: Verify contracts
-    uses: midspiral/LemmaScript/.github/workflows/verify.yml@cb1dda6b958aede92a8f79e54d1a82735c8d498f
+    uses: midspiral/LemmaScript/.github/workflows/verify.yml@454b63ab36214fd516ec913d67c0e0158cf04de6
     with:
       backend: dafny
       # The tools that regenerate and verify come from this ref. It matches
